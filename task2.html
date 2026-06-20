@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>University Admission Form</title>
+</head>
+<body>
+
+    <h1>University Admission Form</h1>
+
+    <form>
+
+        <fieldset>
+
+
+            <legend>Personal Information</legend>
+
+            Name:
+            <input type="text" maxlength="30" required>
+            <br><br>
+
+            Email:
+            <input type="email" required>
+            <br><br>
+
+            Date of Birth:
+            <input type="date" required>
+            <br><br>
+
+            Gender:
+            <input type="radio" name="gender"> Male
+            <input type="radio" name="gender"> Female
+            <input type="radio" name="gender"> Others
+
+            <br><br>
+
+        </fieldset>
+
+
+        <br>
+
+        <fieldset>
+            <legend>Academic Information</legend>
+
+            Previous Institution:
+            
+            <input type="text" required>
+            <br><br>
+
+            Preferred Department:
+            <select required>
+                <option>CSE</option>
+                <option>EEE</option>
+                <option>BBA</option>
+            </select>
+            <br><br>
+
+            Interests:
+            <input type="checkbox"> Operating System
+            <input type="checkbox"> Data Structure
+            <input type="checkbox"> AI
+            <br><br>
+
+            Upload Transcript:
+            <input type="file" required>
+            <br><br>
+        </fieldset>
+
+        <br>
+
+        <input type="submit" value="Submit">
+        <input type="reset" value="Reset">
+
+    </form>
+
+</body>
+</html>
