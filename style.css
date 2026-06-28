@@ -1,0 +1,29 @@
+body {
+    font-style:arial;
+    text-align:center;
+
+}
+
+header {
+    margin: 20px;
+}
+
+.profile {
+    padding:20px;
+    border:10px;
+    margin:auto;
+    background-color: red;
+
+}
+
+.profile {
+
+    border-radius:20px;
+
+}
+
+footer {
+
+    background-color: azure;
+    margin:20px;
+}
