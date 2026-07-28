@@ -1,0 +1,79 @@
+.menu{
+    display:inline-flex;
+    flex-direction:column;
+
+}
+
+
+
+.item{
+    width:150px;
+    height:40px;
+    background-color:skyblue;
+    
+
+}
+
+.item.hover{
+    border-color:red;
+
+}
+.item.focus{
+    font-weight:bold;
+
+}
+
+
+.item2{
+    width:150px;
+    height:40px;
+    background-color:skyblue;
+    
+
+}
+
+.item2.hover{
+    border-color:red;
+
+}
+.item2.focus{
+    font-weight:bold;
+    
+}
+
+
+.item3{
+    width:150px;
+    height:40px;
+    background-color:skyblue;
+    
+
+}
+
+.item3.hover{
+    border-color:2px solid red;
+
+}
+.item3.focus{
+    font-weight:bold;
+    
+}
+
+
+.item4{
+    width:150px;
+    height:40px;
+    background-color:skyblue;
+    
+
+}
+
+.item4.hover{
+    border-color:red;
+
+}
+.item4.focus{
+    font-weight:bold;
+    
+}
+
