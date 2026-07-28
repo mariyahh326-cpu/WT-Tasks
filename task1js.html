@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Registration Form Validation</title>
+    </head>
+
+    <body>
+        <h2>Student Registration Form</h2>
+    </body>
+
+    <form id="myForm">
+
+        <label for="name">Full Name:</label><br>
+        <input type="text" id="fname">
+        <p id="nameError"></p>
+
+        <label for="Email">Email</label><br>
+        <input for="email" id="email">
+        <p id="emailError"></p>
+        
+
+        <label for="name">Password:</label><br>
+        <input type="password" id="password">
+        <p id="passwordError"<p>
+            
+        <label for="ConfirmPass">Confirm Password</label><br>
+        <input type="password" id="pass">
+        <p id="cpassError"></p>
+
+        <label for="PhoneNumber">Phone Number</label><br>
+        <input type="number" id="pnumber">
+        <p id="PhoneError"></p>
+
+        <input type="submit" value="Register">
+    
+    </form>
+
+
+    <h3 id="success"></h3>
+
+    <script>
+
+        document.getElementById("myForm").addEventListener("submit",function(event)){
+
+            event.preventDefault();
+
+            document.getElementById("emailError").innerText="";
+            document.getElementById("passwordError").innerText="";
+            document.getElementById(cpassError).innerText="";
+            document.getElementById(PhoneError).innerText="";
+            document.getElementById("submit").innerText="";
+
+
+            let email=document.getElementById("email").value;
+            let password=document.getElementById("password").value;
+            let confirm=document.getElementById("confirmPassword").value;
+            let phone=document.getElementById("phone").value;
+
+            let valid=true;
+
+            if(email.indexOf("@")) == -1 || email.indexOf(".")==1{
+                document.getElementById("emailError").innerText="Invalid Email";
+                valid=false;
+            }
+
+
+            if(password.length<6){
+
+                document.getElemeyById("passwrodError").innerText="password must be at least 6 characters long";
+                valid=false;
+
+            }
+
+            
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        }
+
+
+
+    </script>
+
+    
+
+
+
+
+</html>

@@ -1,0 +1,36 @@
+body{
+    background-color:lightgray;
+
+}
+
+#heading{
+    text-align:center;
+    display:block;
+    background-color:darkblue;
+    color:white;
+}
+
+#price{
+    padding:10px;
+    margin:10px;
+
+}
+
+#typeSelect{
+    padding:10px;
+    margin:10px;
+
+}
+
+#btn{
+    padding:10px;
+    margin:10px;
+    
+}
+
+#para{
+    background-color: yellow;
+    border: 2px solid black;
+    width:300px;
+    display:none;
+}

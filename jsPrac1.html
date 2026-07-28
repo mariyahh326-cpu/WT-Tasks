@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html>
+    <title>Checking</title>
+    <head>Form Validation</head>
+    <script src="jdPrac1.js" defer></script>
+
+    <body>
+        <form action="" method="" enctype="multipart/form-data" onsubmit="return validation">
+
+            <label for="name">Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name"><br>
+            <span id="nameErr" style="color:red">
+            </span><br>
+
+            <label for="age">Age:</label>
+            <input type="number" id="age" name="age" placeholder="Enter your age"><br>
+            <span id="ageErr" style="color:red"></span><br>
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email:"><br>
+            <span id="emailErr" style="color: red"></span><br>
+
+            <label for="pass">Password:</label>
+            <input type="password" id="pass" name="pass" placeholder="Enter password"><br>
+            <span id="passErr" style="color:red"></span><br>
+
+            <label for="cPass">Confirm Password</label>
+            <input type="password" id="cPass" name="cPass" placeholder="Confirm Password"><br>
+            <span id="cPassErr" style="color:red"></span><br>
+
+            <label for="gender">Gender</label>
+            <input type="radio" id="male" name="male" value="male">male
+            <input type="radio" id="female" name="female" value="female">female
+            <input type="radio" id="others" name="others" value="others">others
+            <span id="genderErr" style="color:red"></span><br>
+
+            <label for="favSports">Favorite Sports</label>
+            <input type="checkbox" id="cricket" name="cricket" value="cricket">cricket
+            <input type="checkbox" id="football" name="football" value="football">football
+            <span id="sportsErr" style="color:red">
+            </span><br>
+
+            <label for="country">Country</label>
+            <select id="country" name="country">
+                <option value="selection" id="select">Select Option</option>
+                <option value="USA" id="usa">USA</option>
+                <option value="Mexico" id="mexico">Mexico</option>
+                <option value="Bangladesh" id="bd">Bangladesh</option>
+                <span id="countryErr" style="color:red"></span></select><br>
+
+                <label for="Pic">Profile Picture</label>
+                <input type="file" id="pic" name="pic"><br>
+                <span id="picErr" style="color:red"></span><br>
+
+
+                <input type="submit" id="submit" name="submit" value="submit"><br>
+
+
+            </form>    
+
+
+           
+
+
+
+
+
+
+    </body>
+
+</html>

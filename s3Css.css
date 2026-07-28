@@ -1,0 +1,22 @@
+.container{
+    display: inline-flex;
+    flex-wrap:wrap;
+    gap:10px;
+    background-color: lightgray;
+
+}
+
+.cards{
+    width:200px;
+    height:120px;
+    background-color:orange;
+    border: 2px solid black;
+    justify-content:center;
+    align-items: center;
+    display:flex;
+}
+
+#btn{
+    width:200px;
+    height:100px;
+}

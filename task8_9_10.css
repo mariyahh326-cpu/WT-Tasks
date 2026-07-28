@@ -1,0 +1,43 @@
+header{
+    text-align:center;
+    background-color:lightblue;
+
+}
+
+.menu{
+    display:inline-block;
+    width: 20%;
+    background-color:pink;
+    border: 2px solid black;
+    padding:10px;
+    margin:20px;
+
+}
+
+.mainNews{
+    width: 55%;
+    background-color:yellow;
+    border: 2px solid black;
+    padding:10px;
+    margin:20px;
+
+    overflow:auto;
+    position:relative;
+
+
+}
+
+.ad{
+    width:20%;
+    background-color: blue;
+    border: 2px solid black;
+    padding:10px;
+    margin:20px;
+
+    vertical-align:top;
+
+}
+
+p{
+    
+}
